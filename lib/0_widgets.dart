@@ -10,10 +10,7 @@ class HelloWorld extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Center(
-      child: Text(
-        'hello world',
-        textDirection: TextDirection.ltr,
-      ),
+      child: Text('hello world', textDirection: TextDirection.ltr),
     );
   }
 }

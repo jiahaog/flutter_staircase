@@ -2,6 +2,8 @@
 
 An educational project designed to "descend" through the layers of the Flutter framework, from high-level widgets down to the bare-metal `dart:ui` library.
 
+Inspired from [The Mahogany Staircase - Flutter's Layered Design](https://www.youtube.com/watch?v=dkyY9WCGMi0).
+
 ## The Staircase Levels
 
 Each file in this project demonstrates how to render "Hello World" at a different level of abstraction.
