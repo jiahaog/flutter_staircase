@@ -1,17 +1,39 @@
-# flutter_staircase
+# Flutter Staircase
 
-A new Flutter project.
+An educational project designed to "descend" through the layers of the Flutter framework, from high-level widgets down to the bare-metal `dart:ui` library.
 
-## Getting Started
+## The Staircase Levels
 
-This project is a starting point for a Flutter application.
+Each file in this project demonstrates how to render "Hello World" at a different level of abstraction.
 
-A few resources to get you started if this is your first Flutter project:
+1.  **Level 0: Widgets (`lib/0_widgets.dart`)**
+    *   The standard declarative way of building UIs.
+    *   Uses `runApp` and the `Widget` tree.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+2.  **Level 1: Elements (`lib/1_element.dart`)**
+    *   The "glue" between Widgets and RenderObjects.
+    *   Manages the lifecycle and tree reconciliation.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+3.  **Level 2: RenderObjects (`lib/2_render_object.dart`)**
+    *   The workhorse layer.
+    *   Manual handling of constraints, layout, and painting.
+
+4.  **Level 3: Layers (`lib/3_layer.dart`)**
+    *   The compositor layer.
+    *   Organizes painting commands for the GPU.
+
+5.  **Level 4: Dart UI (`lib/4_dart_ui.dart`)**
+    *   The bare metal.
+    *   Direct communication with the Flutter Engine.
+
+## Usage
+
+To run a specific level, use the `flutter run` command on the file:
+
+```bash
+flutter run lib/0_widgets.dart
+flutter run lib/1_element.dart
+flutter run lib/2_render_object.dart
+flutter run lib/3_layer.dart
+flutter run lib/4_dart_ui.dart
+```
